@@ -1,0 +1,2169 @@
+[
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/20/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold, structured."
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-67890fedcba1",
+            "timestamp": "01/22/2024 14:30:00",
+            "amount_usd": 8750.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "3a4b5c6d-f7e8-9012-3456-7890fedcba23",
+            "timestamp": "01/25/2024 11:00:00",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-890fedcba34",
+            "timestamp": "01/29/2024 16:45:00",
+            "amount_usd": 9900.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Final wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "5a6b7c8d-f901-2345-6789-0fedcba4567",
+            "timestamp": "02/05/2024 09:00:00",
+            "amount_usd": 75000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Large wire transfer, potentially related to the smaller transactions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890abcdef",
+            "timestamp": "01/18/2024 10:15:22",
+            "amount_usd": 9500.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "2b3c4d5e-f6a1-0987-6543-210fedcba987",
+            "timestamp": "01/20/2024 14:30:10",
+            "amount_usd": 8750.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, also below $10k."
+          },
+          {
+            "tx_id": "3c4d5e6f-a1b2-9876-5432-10fedcba9876",
+            "timestamp": "01/22/2024 09:45:05",
+            "amount_usd": 9200.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Third wire transfer, again below $10k."
+          },
+          {
+            "tx_id": "4d5e6f1a-b2c3-8765-4321-0fedcba98765",
+            "timestamp": "02/10/2024 11:20:33",
+            "amount_usd": 15000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Large wire transfer."
+          },
+          {
+            "tx_id": "5e6f1a2b-c3d4-7654-3210-fedcba987654",
+            "timestamp": "02/12/2024 16:55:48",
+            "amount_usd": 75000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Large wire transfer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": null,
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/16/2024 10:15:30",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to shell company"
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-67890fedcba1",
+            "timestamp": "01/16/2024 14:20:15",
+            "amount_usd": 8750.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to related party"
+          },
+          {
+            "tx_id": "3a4b5c6d-e7f8-9012-3456-7890fedcba2",
+            "timestamp": "01/17/2024 09:30:45",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, structured to avoid reporting"
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-890fedcba3",
+            "timestamp": "01/17/2024 11:00:00",
+            "amount_usd": 9800.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer"
+          },
+          {
+            "tx_id": "5a6b7c8d-f0a1-2345-6789-0fedcba4",
+            "timestamp": "01/18/2024 16:45:20",
+            "amount_usd": 9000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Funds transferred"
+          },
+          {
+            "tx_id": "6a7b8c9d-f1a2-3456-7890-fedcba50",
+            "timestamp": "01/18/2024 18:00:10",
+            "amount_usd": 8500.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Funds transferred"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/28/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Credit card"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer",
+        "U.S. Currency"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f0e1d2c3-b4a5-6789-0123-4567890fedcb",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890abcdef",
+            "timestamp": "01/16/2024 10:15:22",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k"
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-7890fedcba98",
+            "timestamp": "01/16/2024 14:30:11",
+            "amount_usd": 8000.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash withdrawal below $10k"
+          },
+          {
+            "tx_id": "3a4b5c6d-e7f8-9012-3456-890fedcba987",
+            "timestamp": "01/17/2024 09:00:00",
+            "amount_usd": 9000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k"
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-90fedcba9876",
+            "timestamp": "01/17/2024 16:45:33",
+            "amount_usd": 8500.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash withdrawal below $10k"
+          },
+          {
+            "tx_id": "5a6b7c8d-e9f0-1234-5678-0fedcba98765",
+            "timestamp": "01/18/2024 11:20:44",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k"
+          },
+          {
+            "tx_id": "6a7b8c9d-f0e1-2345-6789-edcba9876543",
+            "timestamp": "01/18/2024 13:55:55",
+            "amount_usd": 8800.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash withdrawal below $10k"
+          },
+          {
+            "tx_id": "7a8b9c0d-f1e2-3456-7890-dcba98765432",
+            "timestamp": "01/19/2024 15:10:10",
+            "amount_usd": 9100.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k"
+          },
+          {
+            "tx_id": "8a9b0c1d-f2e3-4567-8901-cba987654321",
+            "timestamp": "01/19/2024 17:25:25",
+            "amount_usd": 8700.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash withdrawal below $10k"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $125,000",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Credit card"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer",
+        "U.S. Currency"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "timestamp": "01/20/2024 09:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "fedcba98-7654-3210-fedc-ba9876543210",
+            "timestamp": "01/22/2024 14:30:00",
+            "amount_usd": 9750.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, similar pattern."
+          },
+          {
+            "tx_id": "1a2b3c4d-5e6f-7890-1234-567890abcdef",
+            "timestamp": "01/27/2024 11:00:00",
+            "amount_usd": 9900.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Third wire transfer, continuing the pattern."
+          },
+          {
+            "tx_id": "2a3b4c5d-6e7f-8901-2345-67890abcdef0",
+            "timestamp": "02/05/2024 10:00:00",
+            "amount_usd": 85000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Large wire transfer, potentially related."
+          },
+          {
+            "tx_id": "3a4b5c6d-7e8f-9012-3456-7890abcdef01",
+            "timestamp": "02/10/2024 15:45:00",
+            "amount_usd": 10000.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash withdrawal, suspicious after the wires."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "03/20/2024"
+      },
+      "28_CumulativeAmount": "Approximately $125,000",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7f89-0123-4567890fedcb",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-5e6f-7890-1234-567890abcdef",
+            "timestamp": "01/20/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to an unknown account."
+          },
+          {
+            "tx_id": "2b3c4d5e-6f78-9012-3456-7890abcdef12",
+            "timestamp": "01/22/2024 14:30:00",
+            "amount_usd": 9750.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer to a different unknown account."
+          },
+          {
+            "tx_id": "3c4d5e6f-7890-1234-5678-90abcdef1234",
+            "timestamp": "01/25/2024 09:00:00",
+            "amount_usd": 9800.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, same pattern."
+          },
+          {
+            "tx_id": "4d5e6f78-9012-3456-7890-abcdef123456",
+            "timestamp": "02/10/2024 11:00:00",
+            "amount_usd": 9900.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, same pattern."
+          },
+          {
+            "tx_id": "5e6f7890-1234-5678-90ab-cdef12345678",
+            "timestamp": "02/15/2024 13:00:00",
+            "amount_usd": 9600.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, same pattern."
+          },
+          {
+            "tx_id": "6f7890ab-cdef-1234-5678-90abcdef1234",
+            "timestamp": "03/10/2024 16:00:00",
+            "amount_usd": 9850.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, same pattern."
+          },
+          {
+            "tx_id": "7890abcd-ef12-3456-7890-abcdef123456",
+            "timestamp": "03/15/2024 17:00:00",
+            "amount_usd": 9700.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, same pattern."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/16/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-67890fedcba1",
+            "timestamp": "01/17/2024 14:30:00",
+            "amount_usd": 9750.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below the reporting threshold."
+          },
+          {
+            "tx_id": "3a4b5c6d-e7f8-9012-3456-7890fedcba2",
+            "timestamp": "01/18/2024 11:00:00",
+            "amount_usd": 9800.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Third wire transfer, similar pattern."
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-890fedcba3",
+            "timestamp": "01/22/2024 16:45:00",
+            "amount_usd": 9600.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Fourth wire transfer, continuing the pattern."
+          },
+          {
+            "tx_id": "5a6b7c8d-e9fa-1234-5678-90fedcba4",
+            "timestamp": "01/29/2024 09:30:00",
+            "amount_usd": 9900.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Fifth wire transfer, same pattern."
+          },
+          {
+            "tx_id": "6a7b8c9d-ea0b-2345-6789-0fedcba5",
+            "timestamp": "02/05/2024 13:15:00",
+            "amount_usd": 9400.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Sixth wire transfer, below threshold."
+          },
+          {
+            "tx_id": "7a8b9c0d-eb1c-3456-7890-fedcba6",
+            "timestamp": "02/12/2024 15:00:00",
+            "amount_usd": 9850.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Seventh wire transfer, same pattern."
+          },
+          {
+            "tx_id": "8a9b0c1d-ec2d-4567-890f-edcba7",
+            "timestamp": "02/19/2024 10:45:00",
+            "amount_usd": 9550.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Eighth wire transfer, continuing the pattern."
+          },
+          {
+            "tx_id": "9a0b1c2d-ed3e-5678-90fe-dcba8",
+            "timestamp": "02/26/2024 14:00:00",
+            "amount_usd": 9700.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Ninth wire transfer, same pattern."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [
+        "Transaction with no apparent economic, business, or lawful purpose"
+      ],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity line of credit"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f0e1d2c3-b4a5-6789-0123-4567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ],
+          "35_OtherSuspiciousActivities": [
+            "Transaction with no apparent economic, business, or lawful purpose"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890abcdef01",
+            "timestamp": "01/18/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to an unknown account."
+          },
+          {
+            "tx_id": "2a3b4c5d-f6e7-8901-2345-67890abcdef012",
+            "timestamp": "01/20/2024 14:30:00",
+            "amount_usd": 8750.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to a different unknown account."
+          },
+          {
+            "tx_id": "3a4b5c6d-0f1e-2345-6789-0abcdef123456",
+            "timestamp": "02/05/2024 09:00:00",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer."
+          },
+          {
+            "tx_id": "4a5b6c7d-1f2e-3456-7890-abcdef12345678",
+            "timestamp": "02/10/2024 16:45:00",
+            "amount_usd": 8900.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer."
+          },
+          {
+            "tx_id": "5a6b7c8d-2f3e-4567-8901-bcdef123456789",
+            "timestamp": "02/15/2024 11:30:00",
+            "amount_usd": 9100.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer."
+          },
+          {
+            "tx_id": "6a7b8c9d-3f4e-5678-9012-cdef1234567890",
+            "timestamp": "02/20/2024 13:00:00",
+            "amount_usd": 9400.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer."
+          },
+          {
+            "tx_id": "7a8b9c0d-4f5e-6789-0123-def1234567890ab",
+            "timestamp": "02/25/2024 15:15:00",
+            "amount_usd": 9300.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer."
+          },
+          {
+            "tx_id": "8a9b0c1d-5f6e-7890-1234-ef1234567890abcd",
+            "timestamp": "02/28/2024 10:00:00",
+            "amount_usd": 9600.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": null,
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Credit card"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer",
+        "U.S. Currency"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/16/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-67890fedcba1",
+            "timestamp": "01/17/2024 11:30:00",
+            "amount_usd": 8000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, also below $10k."
+          },
+          {
+            "tx_id": "3a4b5c6d-e7f8-9012-3456-7890fedcba23",
+            "timestamp": "01/18/2024 14:00:00",
+            "amount_usd": 7500.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash withdrawal."
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-890fedcba34",
+            "timestamp": "01/20/2024 09:45:00",
+            "amount_usd": 9000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k."
+          },
+          {
+            "tx_id": "5a6b7c8d-e9fa-1234-5678-90fedcba456",
+            "timestamp": "01/22/2024 13:10:00",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k."
+          },
+          {
+            "tx_id": "6a7b8c9d-ea0b-2345-6789-0fedcba5678",
+            "timestamp": "01/23/2024 16:20:00",
+            "amount_usd": 8800.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash withdrawal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "03/15/2024",
+        "to": "04/20/2024"
+      },
+      "28_CumulativeAmount": null,
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity line of credit"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "03/18/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-67890fedcba1",
+            "timestamp": "03/19/2024 14:30:00",
+            "amount_usd": 8750.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, also below $10k."
+          },
+          {
+            "tx_id": "3a4b5c6d-e7f8-9012-3456-7890fedcba2",
+            "timestamp": "03/20/2024 09:00:00",
+            "amount_usd": 9200.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Yet another wire transfer, below $10k."
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-890fedcba3",
+            "timestamp": "03/21/2024 11:45:00",
+            "amount_usd": 9800.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, also below $10k."
+          },
+          {
+            "tx_id": "5a6b7c8d-e9fa-1234-5678-90fedcba4",
+            "timestamp": "03/22/2024 16:20:00",
+            "amount_usd": 9100.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below $10k."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [
+        "Transaction with no apparent economic, business, or lawful purpose"
+      ],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f0e1d2c3-b4a5-6789-0123-4567890fedcb",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ],
+          "35_OtherSuspiciousActivities": [
+            "Transaction with no apparent economic, business, or lawful purpose"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890abcdef",
+            "timestamp": "01/16/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "2a3b4c5d-f6e7-8901-2345-67890abcdef01",
+            "timestamp": "01/17/2024 14:30:00",
+            "amount_usd": 8000.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "3a4b5c6d-e7f8-9012-3456-7890abcdef012",
+            "timestamp": "01/18/2024 09:00:00",
+            "amount_usd": 7500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "4a5b6c7d-f8e9-0123-4567-890abcdef0123",
+            "timestamp": "01/19/2024 16:45:00",
+            "amount_usd": 9000.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "5a6b7c8d-f9e0-1234-5678-90abcdef01234",
+            "timestamp": "01/22/2024 11:20:00",
+            "amount_usd": 8500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "6a7b8c9d-f0e1-2345-6789-0abcdef012345",
+            "timestamp": "01/23/2024 13:55:00",
+            "amount_usd": 9200.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "7a8b9c0d-f1e2-3456-7890-1abcdef0123456",
+            "timestamp": "01/24/2024 15:10:00",
+            "amount_usd": 9800.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "8a9b0c1d-f2e3-4567-8901-2abcdef01234567",
+            "timestamp": "01/25/2024 12:05:00",
+            "amount_usd": 9700.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "9a0b1c2d-f3e4-5678-9012-3abcdef012345678",
+            "timestamp": "01/26/2024 17:35:00",
+            "amount_usd": 9900.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "0a1b2c3d-f4e5-6789-0123-4abcdef0123456789",
+            "timestamp": "01/29/2024 14:40:00",
+            "amount_usd": 10000.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "a1b2c3d4-f5e6-7890-1234-567890abcdef012345",
+            "timestamp": "01/30/2024 11:10:00",
+            "amount_usd": 10000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "b1c2d3e4-f6a7-8901-2345-67890abcdef0123456",
+            "timestamp": "01/31/2024 16:20:00",
+            "amount_usd": 10000.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 120000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $120,000",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [
+        "Transaction with no apparent economic, business, or lawful purpose"
+      ],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ],
+          "35_OtherSuspiciousActivities": [
+            "Transaction with no apparent economic, business, or lawful purpose"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-5e6f-7890-1234-567890fedcba",
+            "timestamp": "01/20/2024 10:15:00",
+            "amount_usd": 8000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "2a3b4c5d-6e7f-8901-2345-67890fedcba1",
+            "timestamp": "01/22/2024 14:30:00",
+            "amount_usd": 7500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below $10k."
+          },
+          {
+            "tx_id": "3a4b5c6d-7e8f-9012-3456-7890fedcba2",
+            "timestamp": "02/10/2024 09:00:00",
+            "amount_usd": 9000.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, below $10k."
+          },
+          {
+            "tx_id": "4a5b6c7d-8e9f-0123-4567-890fedcba3",
+            "timestamp": "02/15/2024 16:45:00",
+            "amount_usd": 95000.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Large wire transfer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [
+        "Transaction with no apparent economic, business, or lawful purpose"
+      ],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity line of credit"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer",
+        "Personal/Business check"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ],
+          "35_OtherSuspiciousActivities": [
+            "Transaction with no apparent economic, business, or lawful purpose"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/18/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-67890fedcba",
+            "timestamp": "01/18/2024 14:30:00",
+            "amount_usd": 9700.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "3a4b5c6d-e7f8-9012-3456-7890fedcba",
+            "timestamp": "01/19/2024 09:00:00",
+            "amount_usd": 9600.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-890fedcba",
+            "timestamp": "01/22/2024 11:45:00",
+            "amount_usd": 9800.0,
+            "product_type": "Home equity line of credit",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "5a6b7c8d-e9f0-1234-5678-90fedcba",
+            "timestamp": "01/22/2024 15:00:00",
+            "amount_usd": 9900.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to unknown recipient."
+          },
+          {
+            "tx_id": "6a7b8c9d-f0a1-2345-6789-0fedcba9",
+            "timestamp": "02/28/2024 16:00:00",
+            "amount_usd": 65000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Personal/Business check",
+            "notes": "Check to unknown vendor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": null,
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Credit card"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer",
+        "U.S. Currency"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/18/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "2b3c4d5e-f6a7-8901-2345-67890fedcba1",
+            "timestamp": "01/19/2024 14:30:00",
+            "amount_usd": 8000.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash deposit below $10k."
+          },
+          {
+            "tx_id": "3c4d5e6f-a7b8-9012-3456-7890fedcba23",
+            "timestamp": "01/22/2024 09:00:00",
+            "amount_usd": 7500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "4d5e6f7a-b8c9-0123-4567-890fedcba34",
+            "timestamp": "01/29/2024 11:45:00",
+            "amount_usd": 9000.0,
+            "product_type": "Credit card",
+            "instrument_type": "U.S. Currency",
+            "notes": "Cash deposit below $10k."
+          },
+          {
+            "tx_id": "5e6f7a8b-c9d0-1234-5678-90fedcba4567",
+            "timestamp": "02/05/2024 16:20:00",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/28/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/18/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10,000 threshold."
+          },
+          {
+            "tx_id": "2a3b4c5d-e6f7-8901-2345-67890fedcba1",
+            "timestamp": "01/20/2024 14:30:00",
+            "amount_usd": 8750.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below $10,000."
+          },
+          {
+            "tx_id": "3a4b5c6d-f7e8-9012-3456-7890fedcba2",
+            "timestamp": "01/22/2024 09:00:00",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, structured to avoid reporting."
+          },
+          {
+            "tx_id": "4a5b6c7d-e8f9-0123-4567-890fedcba3",
+            "timestamp": "02/01/2024 11:45:00",
+            "amount_usd": 9800.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, continues structuring pattern."
+          },
+          {
+            "tx_id": "5a6b7c8d-f901-2345-6789-0fedcba4",
+            "timestamp": "02/03/2024 16:00:00",
+            "amount_usd": 9100.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, part of the pattern."
+          },
+          {
+            "tx_id": "6a7b8c9d-0123-4567-890f-edcba567890f",
+            "timestamp": "02/05/2024 13:20:00",
+            "amount_usd": 8900.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, consistent with structuring."
+          },
+          {
+            "tx_id": "7a8b9c0d-2345-6789-0fed-cba67890f123",
+            "timestamp": "02/10/2024 10:00:00",
+            "amount_usd": 75000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Large wire transfer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": null,
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer",
+        "U.S. Currency"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-5e6f-7890-1234-567890fedcba",
+            "timestamp": "01/18/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold."
+          },
+          {
+            "tx_id": "2b3c4d5e-6f7a-8901-2345-67890fedcba1",
+            "timestamp": "01/20/2024 14:30:00",
+            "amount_usd": 8750.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below the $10k reporting threshold."
+          },
+          {
+            "tx_id": "3c4d5e6f-7a8b-9012-3456-7890fedcba23",
+            "timestamp": "01/22/2024 09:00:00",
+            "amount_usd": 9800.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Third wire transfer, also below $10k."
+          },
+          {
+            "tx_id": "4d5e6f7a-8b90-1234-5678-90fedcba345",
+            "timestamp": "02/10/2024 11:45:00",
+            "amount_usd": 9200.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below the $10k reporting threshold."
+          },
+          {
+            "tx_id": "5e6f7a8b-9012-3456-7890-fedcba4567",
+            "timestamp": "02/12/2024 16:00:00",
+            "amount_usd": 8900.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below the $10k reporting threshold."
+          },
+          {
+            "tx_id": "6f7a8b90-1234-5678-90fedcba5678",
+            "timestamp": "02/15/2024 10:00:00",
+            "amount_usd": 9000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below the $10k reporting threshold."
+          },
+          {
+            "tx_id": "7a8b9012-3456-7890-fedcba6789",
+            "timestamp": "02/20/2024 13:00:00",
+            "amount_usd": 9700.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below the $10k reporting threshold."
+          },
+          {
+            "tx_id": "8b901234-5678-90fedcba7890",
+            "timestamp": "02/25/2024 15:00:00",
+            "amount_usd": 9300.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, below the $10k reporting threshold."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/28/2024"
+      },
+      "28_CumulativeAmount": null,
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer",
+        "U.S. Currency"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "timestamp": "01/16/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k"
+          },
+          {
+            "tx_id": "fedcba98-7654-3210-fedc-ba9876543210",
+            "timestamp": "01/17/2024 14:30:00",
+            "amount_usd": 9800.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire transfer, also below $10k"
+          },
+          {
+            "tx_id": "1a2b3c4d-5e6f-7890-1234-567890abcdef",
+            "timestamp": "01/18/2024 09:00:00",
+            "amount_usd": 9700.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Yet another wire transfer, below $10k, same pattern"
+          },
+          {
+            "tx_id": "2a3b4c5d-6e7f-8901-2345-67890abcdef0",
+            "timestamp": "02/10/2024 11:00:00",
+            "amount_usd": 87000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Large wire transfer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 125000.0,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "03/15/2024",
+        "to": "04/01/2024"
+      },
+      "28_CumulativeAmount": "Approximately $125,000",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f1a2b3c4-d5e6-7890-1234-567890fedcba",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "03/16/2024 10:15:00",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10k threshold"
+          },
+          {
+            "tx_id": "2a3b4c5d-f6e7-8901-2345-67890abcdef0",
+            "timestamp": "03/17/2024 14:30:00",
+            "amount_usd": 9750.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire, still below $10k"
+          },
+          {
+            "tx_id": "3a4b5c6d-0f1e-2345-6789-0abcdef01234",
+            "timestamp": "03/19/2024 09:00:00",
+            "amount_usd": 9800.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Third wire, also below $10k"
+          },
+          {
+            "tx_id": "4a5b6c7d-1e2f-3456-7890-1234567890ab",
+            "timestamp": "03/20/2024 11:45:00",
+            "amount_usd": 9900.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Fourth wire, just under the threshold"
+          },
+          {
+            "tx_id": "5a6b7c8d-2f3e-4567-8901-234567890abc",
+            "timestamp": "03/21/2024 16:20:00",
+            "amount_usd": 9600.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Fifth wire, under the threshold."
+          },
+          {
+            "tx_id": "6a7b8c9d-3e4f-5678-9012-34567890abcd",
+            "timestamp": "03/22/2024 13:10:00",
+            "amount_usd": 75000.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Final wire to complete the mortgage."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f0e1d2c3-b4a5-6789-0123-4567890fedcb",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890abcdef01",
+            "timestamp": "01/18/2024 10:15:23",
+            "amount_usd": 9500.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer to an unknown account."
+          },
+          {
+            "tx_id": "2a3b4c5d-f6e7-9012-3456-7890abcdef12",
+            "timestamp": "01/20/2024 14:30:10",
+            "amount_usd": 9750.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, source of funds unclear."
+          },
+          {
+            "tx_id": "3a4b5c6d-0e1f-2345-6789-0abcde23",
+            "timestamp": "01/22/2024 09:00:45",
+            "amount_usd": 9800.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, destination account suspicious."
+          },
+          {
+            "tx_id": "4a5b6c7d-1f2e-3456-7890-1bcdef34",
+            "timestamp": "01/25/2024 11:45:18",
+            "amount_usd": 9600.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, pattern of transactions below $10k."
+          },
+          {
+            "tx_id": "5a6b7c8d-2e3f-4567-8901-2cdefa45",
+            "timestamp": "01/27/2024 16:20:51",
+            "amount_usd": 9900.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, structuring suspected."
+          },
+          {
+            "tx_id": "6a7b8c9d-3f4e-5678-9012-3defab56",
+            "timestamp": "01/29/2024 13:05:37",
+            "amount_usd": 9400.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, avoiding reporting requirements."
+          },
+          {
+            "tx_id": "7a8b9c0d-4e5f-6789-1234-4efabc67",
+            "timestamp": "02/01/2024 18:50:04",
+            "amount_usd": 9850.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, possible fraud indicator."
+          },
+          {
+            "tx_id": "8a9b0c1d-5f6e-7890-2345-5fabcd78",
+            "timestamp": "02/03/2024 12:35:29",
+            "amount_usd": 9700.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer, suspicious activity."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": 123456.78,
+        "no_amount": false
+      },
+      "27_DateOrDateRange": {
+        "from": "01/15/2024",
+        "to": "02/29/2024"
+      },
+      "28_CumulativeAmount": "Approximately $123,456.78",
+      "29_Structuring": [
+        "Multiple transactions below CTR threshold"
+      ],
+      "30_TerroristFinancing": [],
+      "31_Fraud": [
+        "Wire"
+      ],
+      "32_Casinos": [],
+      "33_MoneyLaundering": [
+        "Suspicious EFT/wire transfers"
+      ],
+      "34_IdentificationDocumentation": [],
+      "35_OtherSuspiciousActivities": [],
+      "36_Insurance": [],
+      "37_SecuritiesFuturesOptions": [],
+      "38_MortgageFraud": [],
+      "39_ProductTypesInvolved": [
+        "Residential mortgage",
+        "Home equity loan"
+      ],
+      "40_InstrumentTypesInvolved": [
+        "Funds transfer"
+      ]
+    },
+    "activities": [
+      {
+        "activity_id": "f9e8d7c6-b5a4-3921-4d5c-6b7a80912345",
+        "categories": {
+          "29_Structuring": [
+            "Multiple transactions below CTR threshold"
+          ],
+          "31_Fraud": [
+            "Wire"
+          ],
+          "33_MoneyLaundering": [
+            "Suspicious EFT/wire transfers"
+          ]
+        },
+        "transactions": [
+          {
+            "tx_id": "1a2b3c4d-e5f6-7890-1234-567890fedcba",
+            "timestamp": "01/18/2024 10:15:20",
+            "amount_usd": 9500.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Wire transfer below $10,000 threshold."
+          },
+          {
+            "tx_id": "2a3b4c5d-f6e7-8901-2345-67890abcdef0",
+            "timestamp": "01/20/2024 14:30:10",
+            "amount_usd": 8750.5,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Another wire, below $10,000 threshold."
+          },
+          {
+            "tx_id": "3a4b5c6d-0f1e-2345-6789-0abcdef12345",
+            "timestamp": "01/22/2024 09:00:30",
+            "amount_usd": 9200.0,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Third wire, below $10,000 threshold."
+          },
+          {
+            "tx_id": "4a5b6c7d-1e2f-3456-7890-12345abcdef0",
+            "timestamp": "02/01/2024 11:45:45",
+            "amount_usd": 8800.0,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Fourth wire, below $10,000 threshold."
+          },
+          {
+            "tx_id": "5a6b7c8d-2f3e-4567-8901-23456abcdef0",
+            "timestamp": "02/05/2024 16:20:15",
+            "amount_usd": 9999.99,
+            "product_type": "Home equity loan",
+            "instrument_type": "Funds transfer",
+            "notes": "Fifth wire, just under $10,000."
+          },
+          {
+            "tx_id": "6a7b8c9d-3e4f-5678-9012-34567abcdef0",
+            "timestamp": "02/10/2024 13:10:55",
+            "amount_usd": 70000.79,
+            "product_type": "Residential mortgage",
+            "instrument_type": "Funds transfer",
+            "notes": "Final wire, larger amount, part of the pattern."
+          }
+        ]
+      }
+    ]
+  }
+]
