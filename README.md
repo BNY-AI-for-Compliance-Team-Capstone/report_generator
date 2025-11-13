@@ -1,6 +1,6 @@
 # SAR Report Generator & Copilot
 
-AI-powered Compliance Report Generator that transforms structured suspicious-activity data into regulator-ready Suspicious Activity Reports (SARs).
+AI-powered Compliance Report Narrative generator that transforms structured suspicious-activity data into regulator-ready Suspicious Activity Reports (SARs).
 
 ## Features
 
