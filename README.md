@@ -107,7 +107,7 @@ report_generator/
 │       ├── __init__.py
 │       └── selector.py         # Best narrative selection
 ├── requirements.txt
-├── sar_partII_valid_20case.json  # Example SAR data
+├── sar_dataset.json  # Example SAR data
 └── README.md
 ```
 

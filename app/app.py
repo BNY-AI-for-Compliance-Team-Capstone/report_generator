@@ -96,7 +96,7 @@ st.markdown(
 def main():
     """Main application function."""
     st.markdown(
-        '<div class="main-header">SAR Report Generator & Copilot</div>',
+        '<div class="main-header">SAR Report(Narrative) Generator</div>',
         unsafe_allow_html=True,
     )
     st.markdown("---")
@@ -134,7 +134,7 @@ def main():
     # Input method selection
     input_method = st.radio(
         "Choose input method:",
-        ["📁 Upload JSON File", "📝 Paste JSON Text"],
+        [" Upload JSON File", "📝 Paste JSON Text"],
         horizontal=True,
         help="Select how you want to provide the SAR JSON data",
     )
@@ -192,7 +192,7 @@ def main():
         case_info = extract_case_info(sar_data)
 
         # Display case summary
-        with st.expander("📊 Case Summary", expanded=False):
+        with st.expander("Case Summary", expanded=False):
             col1, col2, col3 = st.columns(3)
             with col1:
                 st.metric("Case ID", case_info.get("case_id", "N/A"))
@@ -257,7 +257,7 @@ def main():
             col1, col2 = st.columns(2)
 
             with col1:
-                st.subheader("🤖 Approach A: Few-Shot ICL")
+                st.subheader("Approach A: Few-Shot ICL")
                 # Convert newlines to HTML breaks and ensure text color
                 narrative_icl_html = st.session_state["narrative_icl"].replace(
                     chr(10), "<br>"
@@ -284,7 +284,7 @@ def main():
                     )
 
             with col2:
-                st.subheader("📋 Approach B: Template-Based NLG")
+                st.subheader("Approach B: Template-Based NLG")
                 # Convert newlines to HTML breaks and ensure text color
                 narrative_nlg_html = st.session_state["narrative_nlg"].replace(
                     chr(10), "<br>"
@@ -312,7 +312,7 @@ def main():
 
             # Evaluation metrics comparison table
             st.markdown("---")
-            st.header("📊 Evaluation Metrics Comparison")
+            st.header("Evaluation Metrics Comparison")
 
             comparison_data = {
                 "Metric": [

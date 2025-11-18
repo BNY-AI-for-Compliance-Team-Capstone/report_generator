@@ -1,0 +1,140 @@
+{
+  "case_id": "CASE-2024-170507",
+  "report_type": "Initial",
+  "generated_at": "2025-11-18T03:42:00Z",
+  "subject": {
+    "subject_id": "C-34505",
+    "name": "Acme LLC",
+    "type": "Individual",
+    "risk_rating": "Medium",
+    "country": "US",
+    "onboarding_date": "2023-02-24",
+    "industry_or_occupation": "Consultant",
+    "beneficial_owners": [
+      "Owner A (60%)",
+      "Owner B (40%)"
+    ],
+    "prior_sars": [
+      "2024-724943"
+    ]
+  },
+  "institution": {
+    "name": "Example Community Bank",
+    "branch_city": "Miami",
+    "branch_state": "NY",
+    "contact_officer": "Brian Lee",
+    "contact_phone": "+1-800-XXX-XXXX",
+    "primary_federal_regulator": "OCC"
+  },
+  "alert": {
+    "alert_id": "ALRT-21016",
+    "alert_date": "2025-05-24",
+    "model_name": "ML Risk Model v2",
+    "trigger_reasons": [
+      "Unusual cash pattern",
+      "Multiple day deposits"
+    ],
+    "risk_score": 0.43,
+    "red_flags": [
+      "Structuring"
+    ]
+  },
+  "external_signals": {
+    "adverse_media": [
+      "News report: subject under investigation"
+    ],
+    "law_enforcement_contacted": {
+      "contacted": false,
+      "agency": null,
+      "contact_name": null,
+      "date": null
+    }
+  },
+  "data_quality": {
+    "missing_subject_tin": false,
+    "missing_counterparty": false,
+    "notes": "Subject declined to explain large cash deposits."
+  },
+  "SuspiciousActivityInformation": {
+    "26_AmountInvolved": {
+      "amount_usd": 45000.0,
+      "no_amount": false
+    },
+    "27_DateOrDateRange": {
+      "from": "07/01/2023",
+      "to": "07/15/2023"
+    },
+    "28_CumulativeAmount": null,
+    "29_Structuring": [
+      "Multiple transactions below CTR threshold"
+    ],
+    "30_TerroristFinancing": [],
+    "31_Fraud": [],
+    "32_Casinos": [],
+    "33_MoneyLaundering": [
+      "Suspicious rapid movement of funds",
+      "Transaction(s) out of pattern"
+    ],
+    "34_IdentificationDocumentation": [],
+    "35_OtherSuspiciousActivities": [
+      "No apparent lawful purpose"
+    ],
+    "36_Insurance": [],
+    "37_SecuritiesFuturesOptions": [],
+    "38_MortgageFraud": [],
+    "39_ProductTypesInvolved": [
+      "Cash deposits",
+      "Funds transfer"
+    ],
+    "40_InstrumentTypesInvolved": [
+      "U.S. Currency",
+      "Funds transfer"
+    ]
+  },
+  "transactions": [
+    {
+      "tx_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      "timestamp": "07/01/2023 09:30:00",
+      "amount_usd": 8500.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX2222",
+      "location": "New York, NY",
+      "product_type": "Cash deposits",
+      "instrument_type": "U.S. Currency",
+      "notes": "Deposit of cash from unknown source."
+    },
+    {
+      "tx_id": "b2c3d4e5-f678-9012-3456-7890abcdef12",
+      "timestamp": "07/05/2023 11:15:00",
+      "amount_usd": 9500.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX3333",
+      "location": "Los Angeles, CA",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Wire transfer to an unrelated offshore entity."
+    },
+    {
+      "tx_id": "c3d4e5f6-7890-1234-5678-90abcdef1234",
+      "timestamp": "07/10/2023 14:00:00",
+      "amount_usd": 7000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX4444",
+      "location": "Chicago, IL",
+      "product_type": "Cash deposits",
+      "instrument_type": "U.S. Currency",
+      "notes": "Multiple cash deposits over a short period, totaling below CTR threshold."
+    },
+    {
+      "tx_id": "d4e5f678-9012-3456-7890-abcdef123456",
+      "timestamp": "07/15/2023 10:00:00",
+      "amount_usd": 20000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX5555",
+      "location": "Miami, FL",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Large wire transfer to a newly opened account with no clear business purpose."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "case_id": "CASE-2024-485144",
+  "report_type": "Initial",
+  "generated_at": "2025-11-18T03:41:58Z",
+  "subject": {
+    "subject_id": "C-49450",
+    "name": "Jane Smith",
+    "type": "Business",
+    "risk_rating": "High",
+    "country": "US",
+    "onboarding_date": "2016-02-27",
+    "industry_or_occupation": "Retail",
+    "beneficial_owners": [
+      "Owner A (60%)",
+      "Owner B (40%)"
+    ],
+    "prior_sars": [
+      "2020-633257"
+    ]
+  },
+  "institution": {
+    "name": "Example Community Bank",
+    "branch_city": "Miami",
+    "branch_state": "NC",
+    "contact_officer": "Brian Lee",
+    "contact_phone": "+1-800-XXX-XXXX",
+    "primary_federal_regulator": "NCUA"
+  },
+  "alert": {
+    "alert_id": "ALRT-86408",
+    "alert_date": "2024-04-05",
+    "model_name": "Rule 230-Structuring",
+    "trigger_reasons": [
+      "Unusual cash pattern",
+      "Multiple day deposits"
+    ],
+    "risk_score": 0.45,
+    "red_flags": [
+      "Structuring"
+    ]
+  },
+  "external_signals": {
+    "adverse_media": [
+      "News report: subject under investigation"
+    ],
+    "law_enforcement_contacted": {
+      "contacted": false,
+      "agency": null,
+      "contact_name": null,
+      "date": null
+    }
+  },
+  "data_quality": {
+    "missing_subject_tin": false,
+    "missing_counterparty": false,
+    "notes": "Subject declined to explain large cash deposits."
+  },
+  "SuspiciousActivityInformation": {
+    "26_AmountInvolved": {
+      "amount_usd": 55000.0,
+      "no_amount": false
+    },
+    "27_DateOrDateRange": {
+      "from": "01/15/2024",
+      "to": "01/20/2024"
+    },
+    "28_CumulativeAmount": "55000.00",
+    "29_Structuring": [
+      "Multiple transactions below CTR threshold"
+    ],
+    "30_TerroristFinancing": [],
+    "31_Fraud": [
+      "Wire"
+    ],
+    "32_Casinos": [],
+    "33_MoneyLaundering": [
+      "Suspicious rapid movement of funds",
+      "Transaction(s) out of pattern"
+    ],
+    "34_IdentificationDocumentation": [],
+    "35_OtherSuspiciousActivities": [
+      "No apparent lawful purpose"
+    ],
+    "36_Insurance": [],
+    "37_SecuritiesFuturesOptions": [],
+    "38_MortgageFraud": [],
+    "39_ProductTypesInvolved": [
+      "Cash deposits",
+      "Funds transfer"
+    ],
+    "40_InstrumentTypesInvolved": [
+      "U.S. Currency",
+      "Funds transfer"
+    ]
+  },
+  "transactions": [
+    {
+      "tx_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      "timestamp": "01/15/2024 10:30:00",
+      "amount_usd": 15000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX2222",
+      "location": "New York, NY",
+      "product_type": "Cash deposits",
+      "instrument_type": "U.S. Currency",
+      "notes": "Initial deposit below CTR threshold"
+    },
+    {
+      "tx_id": "b2c3d4e5-f6a7-8901-2345-67890abcdef0",
+      "timestamp": "01/17/2024 14:00:00",
+      "amount_usd": 20000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX3333",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Wire transfer to unrelated entity"
+    },
+    {
+      "tx_id": "c3d4e5f6-a7b8-9012-3456-7890abcdef01",
+      "timestamp": "01/19/2024 09:15:00",
+      "amount_usd": 20000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX4444",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Second wire transfer to another unrelated entity, totaling over 50k in short period"
+    }
+  ]
+}

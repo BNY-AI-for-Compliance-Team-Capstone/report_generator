@@ -1,0 +1,152 @@
+{
+  "case_id": "CASE-2025-456266",
+  "report_type": "Initial",
+  "generated_at": "2025-11-18T03:41:27Z",
+  "subject": {
+    "subject_id": "C-73658",
+    "name": "Jane Smith",
+    "type": "Individual",
+    "risk_rating": "High",
+    "country": "US",
+    "onboarding_date": "2020-11-02",
+    "industry_or_occupation": "Retail",
+    "beneficial_owners": [
+      "Owner A (60%)",
+      "Owner B (40%)"
+    ],
+    "prior_sars": [
+      "2022-977269"
+    ]
+  },
+  "institution": {
+    "name": "Example Community Bank",
+    "branch_city": "Miami",
+    "branch_state": "NY",
+    "contact_officer": "Alice Johnson",
+    "contact_phone": "+1-800-XXX-XXXX",
+    "primary_federal_regulator": "OCC"
+  },
+  "alert": {
+    "alert_id": "ALRT-75360",
+    "alert_date": "2023-09-04",
+    "model_name": "ML Risk Model v2",
+    "trigger_reasons": [
+      "Unusual cash pattern",
+      "Multiple day deposits"
+    ],
+    "risk_score": 0.8,
+    "red_flags": [
+      "Structuring"
+    ]
+  },
+  "external_signals": {
+    "adverse_media": [
+      "News report: subject under investigation"
+    ],
+    "law_enforcement_contacted": {
+      "contacted": false,
+      "agency": null,
+      "contact_name": null,
+      "date": null
+    }
+  },
+  "data_quality": {
+    "missing_subject_tin": false,
+    "missing_counterparty": false,
+    "notes": "Subject declined to explain large cash deposits."
+  },
+  "SuspiciousActivityInformation": {
+    "26_AmountInvolved": {
+      "amount_usd": 75000.0,
+      "no_amount": false
+    },
+    "27_DateOrDateRange": {
+      "from": "09/01/2024",
+      "to": "09/30/2024"
+    },
+    "28_CumulativeAmount": null,
+    "29_Structuring": [
+      "Multiple transactions below CTR threshold"
+    ],
+    "30_TerroristFinancing": [],
+    "31_Fraud": [
+      "Wire"
+    ],
+    "32_Casinos": [],
+    "33_MoneyLaundering": [
+      "Suspicious EFT/wire transfers",
+      "Suspicious rapid movement of funds",
+      "Transaction(s) out of pattern"
+    ],
+    "34_IdentificationDocumentation": [],
+    "35_OtherSuspiciousActivities": [
+      "No apparent lawful purpose"
+    ],
+    "36_Insurance": [],
+    "37_SecuritiesFuturesOptions": [],
+    "38_MortgageFraud": [],
+    "39_ProductTypesInvolved": [
+      "Funds transfer"
+    ],
+    "40_InstrumentTypesInvolved": [
+      "Funds transfer"
+    ]
+  },
+  "transactions": [
+    {
+      "tx_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      "timestamp": "09/15/2024 10:30:00",
+      "amount_usd": 15000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX2222",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "First of several rapid transfers to a new foreign beneficiary"
+    },
+    {
+      "tx_id": "b2c3d4e5-f6a7-8901-2345-67890abcdef1",
+      "timestamp": "09/16/2024 11:00:00",
+      "amount_usd": 15000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX3333",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Second rapid transfer to a different foreign beneficiary, below CTR threshold"
+    },
+    {
+      "tx_id": "c3d4e5f6-a7b8-9012-3456-7890abcdef12",
+      "timestamp": "09/17/2024 09:45:00",
+      "amount_usd": 15000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX4444",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Third rapid transfer to a third foreign beneficiary, structured to avoid reporting"
+    },
+    {
+      "tx_id": "d4e5f6a7-b8c9-0123-4567-890abcdef123",
+      "timestamp": "09/18/2024 14:00:00",
+      "amount_usd": 15000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX5555",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Fourth rapid transfer to a fourth foreign beneficiary, suspicious pattern continues"
+    },
+    {
+      "tx_id": "e5f6a7b8-c9d0-1234-5678-90abcdef1234",
+      "timestamp": "09/19/2024 16:15:00",
+      "amount_usd": 15000.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX6666",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Fifth rapid transfer to a fifth foreign beneficiary, completing the suspicious transaction sequence"
+    }
+  ]
+}

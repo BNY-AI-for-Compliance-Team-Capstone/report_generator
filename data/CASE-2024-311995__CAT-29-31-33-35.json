@@ -1,0 +1,132 @@
+{
+  "case_id": "CASE-2024-311995",
+  "report_type": "Initial",
+  "generated_at": "2025-11-18T03:42:05Z",
+  "subject": {
+    "subject_id": "C-14355",
+    "name": "Global Trade Corp",
+    "type": "Individual",
+    "risk_rating": "Low",
+    "country": "US",
+    "onboarding_date": "2016-09-11",
+    "industry_or_occupation": "Import/Export",
+    "beneficial_owners": [
+      "Owner A (60%)",
+      "Owner B (40%)"
+    ],
+    "prior_sars": [
+      "2022-487535"
+    ]
+  },
+  "institution": {
+    "name": "Example Community Bank",
+    "branch_city": "New York",
+    "branch_state": "TX",
+    "contact_officer": "Brian Lee",
+    "contact_phone": "+1-800-XXX-XXXX",
+    "primary_federal_regulator": "FRB"
+  },
+  "alert": {
+    "alert_id": "ALRT-40631",
+    "alert_date": "2024-10-23",
+    "model_name": "ML Risk Model v2",
+    "trigger_reasons": [
+      "Unusual cash pattern",
+      "Multiple day deposits"
+    ],
+    "risk_score": 0.53,
+    "red_flags": [
+      "Structuring"
+    ]
+  },
+  "external_signals": {
+    "adverse_media": [
+      "News report: subject under investigation"
+    ],
+    "law_enforcement_contacted": {
+      "contacted": false,
+      "agency": null,
+      "contact_name": null,
+      "date": null
+    }
+  },
+  "data_quality": {
+    "missing_subject_tin": false,
+    "missing_counterparty": false,
+    "notes": "Subject declined to explain large cash deposits."
+  },
+  "SuspiciousActivityInformation": {
+    "26_AmountInvolved": {
+      "amount_usd": 15500.0,
+      "no_amount": false
+    },
+    "27_DateOrDateRange": {
+      "from": "03/15/2024",
+      "to": "03/20/2024"
+    },
+    "28_CumulativeAmount": "15500.00",
+    "29_Structuring": [
+      "Multiple transactions below CTR threshold"
+    ],
+    "30_TerroristFinancing": [],
+    "31_Fraud": [
+      "Wire"
+    ],
+    "32_Casinos": [],
+    "33_MoneyLaundering": [
+      "Suspicious rapid movement of funds",
+      "Transaction(s) out of pattern",
+      "Suspicious EFT/wire transfers"
+    ],
+    "34_IdentificationDocumentation": [],
+    "35_OtherSuspiciousActivities": [
+      "No apparent business purpose",
+      "No apparent lawful purpose"
+    ],
+    "36_Insurance": [],
+    "37_SecuritiesFuturesOptions": [],
+    "38_MortgageFraud": [],
+    "39_ProductTypesInvolved": [
+      "Funds transfer"
+    ],
+    "40_InstrumentTypesInvolved": [
+      "U.S. Currency",
+      "Funds transfer"
+    ]
+  },
+  "transactions": [
+    {
+      "tx_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      "timestamp": "03/15/2024 10:30:00",
+      "amount_usd": 4900.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX2222",
+      "location": "New York, NY",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Wire transfer to a newly opened account with no apparent business purpose."
+    },
+    {
+      "tx_id": "f6e5d4c3-b2a1-0987-6543-210fedcba987",
+      "timestamp": "03/17/2024 14:15:00",
+      "amount_usd": 5100.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX3333",
+      "location": "Los Angeles, CA",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Second large wire transfer within days, destination account unknown."
+    },
+    {
+      "tx_id": "1a2b3c4d-5e6f-7890-abcd-ef0123456789",
+      "timestamp": "03/20/2024 09:00:00",
+      "amount_usd": 5500.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX4444",
+      "location": "Chicago, IL",
+      "product_type": "Funds transfer",
+      "instrument_type": "U.S. Currency",
+      "notes": "Large cash deposit followed by wire transfer, pattern suggests structuring."
+    }
+  ]
+}
