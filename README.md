@@ -1,140 +1,98 @@
-# SAR Report Generator & Copilot
+# SAR Report Generator
 
-AI-powered Compliance Report Narrative generator that transforms structured suspicious-activity data into regulator-ready Suspicious Activity Reports (SARs).
+This project turns structured suspicious-activity data into regulator-ready Suspicious Activity Reports (SARs). Compliance analysts upload a FinCEN Part II JSON file, the system generates two narrative options (one created with Gemini-based in-context learning, one created with a deterministic template engine), evaluates each draft, and recommends the version that best satisfies investigative and regulatory standards. The workflow shortens narrative drafting time from hours to minutes while keeping humans firmly in the review loop.
 
-## Features
+## What This Repository Provides
 
-- **Dual Narrative Generation Approaches:**
-  - **Approach A**: Few-Shot In-Context Learning (ICL) using Gemini AI
-  - **Approach B**: Template-Based Natural Language Generation (NLG)
+- **Narrative generation engines** – `app/narrative_icl` drives the Gemini few-shot prompt, while `app/narrative_nlg` assembles a facts-first template that works completely offline.
+- **Evaluator and selector** – `app/evaluation/metrics.py` scores each narrative for completeness, accuracy, clarity, readability, and FinCEN alignment. `app/selector/selector.py` uses those scores to pick the best candidate.
+- **Streamlit UI** – `app/app.py` exposes an analyst-friendly interface with file upload, narrative preview panes, scoring dashboards, and download buttons.
+- **Reference data** – Sample SAR JSONs, FinCEN field mappings, and narrative examples make it easy to test the system end to end.
 
-- **Comprehensive Evaluation:**
-  - Accuracy & Fidelity to JSON fields
-  - Completeness (5 Ws + How)
-  - Regulatory alignment with FinCEN structure
-  - Clarity & coherence
-  - Readability/linguistic quality
+## Architecture at a Glance
 
-- **Interactive Web Interface:**
-  - Upload SAR JSON files
-  - Side-by-side narrative comparison
-  - Evaluation metrics dashboard
-  - Automatic best narrative selection
-  - Download functionality
+```
+JSON ingestion ──► data validation ──► dual narrative generators
+                                      │
+                                      └─► evaluation metrics ──► selector ──► analyst review/download
+```
 
-## Installation
+Each generator reads the same normalized JSON. The evaluator computes rule-based metrics that emphasize the 5 Ws + How and FinCEN structure. Results are surfaced in Streamlit so analysts can inspect every sentence before submitting to regulators.
 
-1. **Clone the repository** (if not already done):
+## Getting Started
+
+1. **Clone and enter the repo**
    ```bash
-   cd "/Users/Shared/Transferred/Duke/Capstone Project/report_generator"
+   git clone <repo-url>
+   cd report_generator
    ```
-
-2. **Install dependencies:**
+2. **Install Python dependencies**
    ```bash
    pip install -r requirements.txt
    ```
-
-3. **Set up Gemini API Key:**
+3. **Provide a Gemini API key (for the ICL path)**
    ```bash
    export GEMINI_API_KEY='your-api-key-here'
    ```
-   
-   Or you can enter it in the Streamlit app sidebar.
+   You can also paste the key directly into the Streamlit sidebar. The template-based generator works without any external services.
 
-## Running the Application
+## Run the Streamlit Copilot
 
-1. **Navigate to the project directory:**
-   ```bash
-   cd "/Users/Shared/Transferred/Duke/Capstone Project/report_generator"
-   ```
+```bash
+streamlit run app/app.py
+# or use the helper script
+./run_app.sh
+```
 
-2. **Start the Streamlit app:**
-   ```bash
-   streamlit run app/app.py
-   ```
-   
-   Or use the run script:
-   ```bash
-   ./run_app.sh
-   ```
+The interface launches at `http://localhost:8501`. Keep the terminal in the project root so the app can locate its data files.
 
-3. **Access the application:**
-   - Open your browser to `http://localhost:8501`
-   - The app will automatically open in your default browser
-   
-**Important:** Make sure you run the command from the project root directory (where `app/` folder is located).
+## Analyst Workflow
 
-## Usage
-
-1. **Upload a SAR JSON file:**
-   - Click "Choose a SAR JSON file"
-   - Select a JSON file following the SAR Part II schema
-   - Example file: `sar_partII_valid_20case.json`
-
-2. **Generate Narratives:**
-   - Click the "🚀 Generate Narratives" button
-   - The system will generate narratives using both approaches
-
-3. **Review Results:**
-   - View both narratives side-by-side
-   - Check evaluation metrics for each approach
-   - Review the comparison table
-
-4. **Download:**
-   - The best narrative is automatically selected
-   - Download as JSON or TXT format
+1. **Upload data** – Click “Choose a SAR JSON file” and select a document that follows the Part II schema (examples live in `sar_dataset.json` and `sar_data_prev.json`).
+2. **Generate** – Press “🚀 Generate Narratives” to run both engines. Progress indicators surface inside the app.
+3. **Compare** – Review the side-by-side narratives, evaluation radar, and metric tables to understand why one version scores higher.
+4. **Download & share** – The selector highlights the top-scoring narrative and enables TXT/JSON downloads for case management systems.
 
 ## Project Structure
 
 ```
 report_generator/
 ├── app/
-│   ├── __init__.py
-│   ├── app.py                 # Main Streamlit application
-│   ├── ingestion/
-│   │   ├── __init__.py
-│   │   └── parser.py          # JSON parsing and validation
-│   ├── narrative_icl/
-│   │   ├── __init__.py
-│   │   └── generator.py       # Few-shot ICL narrative generation
-│   ├── narrative_nlg/
-│   │   ├── __init__.py
-│   │   └── generator.py       # Template-based NLG generation
-│   ├── evaluation/
-│   │   ├── __init__.py
-│   │   └── metrics.py         # Evaluation metrics
-│   └── selector/
-│       ├── __init__.py
-│       └── selector.py         # Best narrative selection
-├── requirements.txt
-├── sar_dataset.json  # Example SAR data
+│   ├── app.py              # Streamlit UX entry point
+│   ├── ingestion/parser.py # Validates & normalizes SAR JSON
+│   ├── narrative_icl/      # Gemini few-shot prompting
+│   ├── narrative_nlg/      # Offline template writer
+│   ├── evaluation/metrics.py
+│   └── selector/selector.py
+├── data/                   # Optional local storage
+├── sar_dataset.json        # Sample SAR payloads
+├── fincen_sar_fields.json  # Field definitions & hints
 └── README.md
 ```
 
-## Evaluation Metrics
+## Evaluation Criteria
 
-The system evaluates narratives based on:
+The evaluator scores every narrative on:
 
-1. **Completeness**: Checks for 5 Ws + How (Who, What, When, Where, Why, How)
-2. **Regulatory Alignment**: Verifies FinCEN structure (Introduction, Body, Conclusion)
-3. **Accuracy & Fidelity**: Ensures narrative matches JSON data fields
-4. **Readability**: Assesses sentence structure and linguistic quality
-5. **Clarity & Coherence**: Evaluates logical flow and transitions
+1. **Completeness** – Explicit coverage of the 5 Ws + How.
+2. **Regulatory alignment** – Introduction, body, and conclusion structure mirrors FinCEN guidance.
+3. **Accuracy & fidelity** – Narrative facts must match their originating JSON fields.
+4. **Readability** – Sentence length, transitions, and tone stay professional and concise.
+5. **Clarity & coherence** – Events unfold logically so analysts can trace activity quickly.
 
 ## Requirements
 
 - Python 3.8+
-- Streamlit 1.28.0+
-- Google Generative AI SDK
-- Valid Gemini API key
+- Streamlit 1.28+
+- Google Generative AI SDK (for the ICL path)
+- Valid Gemini API key (or skip to rely solely on the template generator)
 
 ## Notes
 
-- The ICL approach requires a valid Gemini API key
-- The NLG approach works offline without API calls
-- Both approaches are evaluated and the best one is automatically selected
-- The application runs entirely locally
+- The entire workflow runs locally; only the Gemini call leaves your machine.
+- Either generator can be used independently. The selector simply surfaces the stronger option for the analyst.
+- The repo doubles as an experimentation harness: you can plug in new prompts, templates, or scoring rules without touching the UI shell.
 
 ## License
 
-See LICENSE file for details.
+See `LICENSE` for full terms.

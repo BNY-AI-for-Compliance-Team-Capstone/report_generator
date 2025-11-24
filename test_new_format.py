@@ -194,13 +194,13 @@ def test_nlg_generation(file_path: Path) -> tuple[bool, str]:
             if alert["alert_id"] in narrative:
                 checks.append(" Alert ID included")
             else:
-                checks.append("⚠️  Alert ID not found in narrative")
+                checks.append("  Alert ID not found in narrative")
 
         if alert.get("model_name"):
             if alert["model_name"] in narrative:
                 checks.append(" Alert model included")
             else:
-                checks.append("⚠️  Alert model not found in narrative")
+                checks.append("  Alert model not found in narrative")
 
         for check in checks:
             print(f"   - {check}")
@@ -209,12 +209,12 @@ def test_nlg_generation(file_path: Path) -> tuple[bool, str]:
         print(f"\n   Preview (first 300 chars):")
         print(f"   {narrative[:300]}...")
 
-        return True, "✅ NLG generation test passed"
+        return True, " NLG generation test passed"
 
     except Exception as e:
         import traceback
 
-        return False, f"❌ Exception: {str(e)}\n{traceback.format_exc()}"
+        return False, f" Exception: {str(e)}\n{traceback.format_exc()}"
 
 
 def main():
@@ -227,7 +227,7 @@ def main():
     data_dir = Path(__file__).parent / "data"
 
     if not data_dir.exists():
-        print(f"❌ Data directory not found: {data_dir}")
+        print(f" Data directory not found: {data_dir}")
         return
 
     # Get a few test files (skip combined_sars.json)
@@ -238,7 +238,7 @@ def main():
     ]  # Test first 3 files
 
     if not test_files:
-        print(f"❌ No test files found in {data_dir}")
+        print(f" No test files found in {data_dir}")
         return
 
     print(f"\nFound {len(test_files)} test file(s)")
@@ -282,8 +282,8 @@ def main():
     failed = total - passed
 
     print(f"\nTotal tests: {total}")
-    print(f"✅ Passed: {passed}")
-    print(f"❌ Failed: {failed}")
+    print(f" Passed: {passed}")
+    print(f" Failed: {failed}")
 
     if failed > 0:
         print(f"\nFailed tests:")
@@ -294,10 +294,10 @@ def main():
     print(f"\n{'='*60}")
 
     if failed == 0:
-        print("🎉 All tests passed! The new format is working correctly.")
+        print(" All tests passed! The new format is working correctly.")
         return 0
     else:
-        print("⚠️  Some tests failed. Please review the errors above.")
+        print("  Some tests failed. Please review the errors above.")
         return 1
 
 
