@@ -1,0 +1,143 @@
+{
+  "case_id": "CASE-2023-420279",
+  "report_type": "Initial",
+  "generated_at": "2025-11-18T03:41:24Z",
+  "subject": {
+    "subject_id": "C-66150",
+    "name": "Global Trade Corp",
+    "type": "Individual",
+    "risk_rating": "High",
+    "country": "US",
+    "onboarding_date": "2016-10-24",
+    "industry_or_occupation": "Import/Export",
+    "beneficial_owners": [
+      "Owner A (60%)",
+      "Owner B (40%)"
+    ],
+    "prior_sars": [
+      "2023-449239"
+    ]
+  },
+  "institution": {
+    "name": "Example Community Bank",
+    "branch_city": "New York",
+    "branch_state": "NC",
+    "contact_officer": "Brian Lee",
+    "contact_phone": "+1-800-XXX-XXXX",
+    "primary_federal_regulator": "OCC"
+  },
+  "alert": {
+    "alert_id": "ALRT-45536",
+    "alert_date": "2023-07-20",
+    "model_name": "ML Risk Model v2",
+    "trigger_reasons": [
+      "Unusual cash pattern",
+      "Multiple day deposits"
+    ],
+    "risk_score": 0.31,
+    "red_flags": [
+      "Structuring"
+    ]
+  },
+  "external_signals": {
+    "adverse_media": [
+      "News report: subject under investigation"
+    ],
+    "law_enforcement_contacted": {
+      "contacted": false,
+      "agency": null,
+      "contact_name": null,
+      "date": null
+    }
+  },
+  "data_quality": {
+    "missing_subject_tin": false,
+    "missing_counterparty": false,
+    "notes": "Subject declined to explain large cash deposits."
+  },
+  "SuspiciousActivityInformation": {
+    "26_AmountInvolved": {
+      "amount_usd": 25500.0,
+      "no_amount": false
+    },
+    "27_DateOrDateRange": {
+      "from": "01/15/2024",
+      "to": "01/18/2024"
+    },
+    "28_CumulativeAmount": null,
+    "29_Structuring": [
+      "Multiple transactions below CTR threshold"
+    ],
+    "30_TerroristFinancing": [],
+    "31_Fraud": [],
+    "32_Casinos": [],
+    "33_MoneyLaundering": [
+      "Suspicious rapid movement of funds",
+      "Transaction(s) out of pattern",
+      "Suspicious use of multiple accounts"
+    ],
+    "34_IdentificationDocumentation": [],
+    "35_OtherSuspiciousActivities": [
+      "No apparent business purpose",
+      "No apparent lawful purpose"
+    ],
+    "36_Insurance": [],
+    "37_SecuritiesFuturesOptions": [],
+    "38_MortgageFraud": [],
+    "39_ProductTypesInvolved": [
+      "Cash deposits",
+      "Funds transfer",
+      "Cash withdrawals"
+    ],
+    "40_InstrumentTypesInvolved": [
+      "U.S. Currency",
+      "Funds transfer"
+    ]
+  },
+  "transactions": [
+    {
+      "tx_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      "timestamp": "01/15/2024 10:30:00",
+      "amount_usd": 4500.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX2222",
+      "location": "Miami, FL",
+      "product_type": "Cash deposits",
+      "instrument_type": "U.S. Currency",
+      "notes": "Structuring a large cash deposit into multiple smaller ones to avoid CTR."
+    },
+    {
+      "tx_id": "b2c3d4e5-f6a7-8901-2345-67890abcdef1",
+      "timestamp": "01/16/2024 11:45:00",
+      "amount_usd": 12000.0,
+      "origin_account": "XXXXXX2222",
+      "destination_account": "XXXXXX3333",
+      "location": "Miami, FL",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Rapid movement of funds to an unrelated offshore account with no clear business purpose."
+    },
+    {
+      "tx_id": "c3d4e5f6-a7b8-9012-3456-7890abcdef12",
+      "timestamp": "01/17/2024 14:00:00",
+      "amount_usd": 5000.0,
+      "origin_account": "XXXXXX3333",
+      "destination_account": "XXXXXX4444",
+      "location": "Miami, FL",
+      "product_type": "Cash withdrawals",
+      "instrument_type": "U.S. Currency",
+      "notes": "Customer withdrew funds shortly after receipt, inconsistent with typical activity."
+    },
+    {
+      "tx_id": "d4e5f6a7-b8c9-0123-4567-890abcdef123",
+      "timestamp": "01/18/2024 09:00:00",
+      "amount_usd": 4000.0,
+      "origin_account": "XXXXXX2222",
+      "destination_account": "XXXXXX5555",
+      "location": "Miami, FL",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Another seemingly unrelated funds transfer to a different account, continuing pattern of rapid movement."
+    }
+  ]
+}

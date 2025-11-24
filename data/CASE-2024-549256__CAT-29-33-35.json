@@ -1,0 +1,130 @@
+{
+  "case_id": "CASE-2024-549256",
+  "report_type": "Initial",
+  "generated_at": "2025-11-18T03:41:50Z",
+  "subject": {
+    "subject_id": "C-84150",
+    "name": "Global Trade Corp",
+    "type": "Individual",
+    "risk_rating": "Medium",
+    "country": "US",
+    "onboarding_date": "2023-04-01",
+    "industry_or_occupation": "Consultant",
+    "beneficial_owners": [
+      "Owner A (60%)",
+      "Owner B (40%)"
+    ],
+    "prior_sars": [
+      "2023-924790"
+    ]
+  },
+  "institution": {
+    "name": "Example Community Bank",
+    "branch_city": "New York",
+    "branch_state": "FL",
+    "contact_officer": "Brian Lee",
+    "contact_phone": "+1-800-XXX-XXXX",
+    "primary_federal_regulator": "OCC"
+  },
+  "alert": {
+    "alert_id": "ALRT-97341",
+    "alert_date": "2025-08-23",
+    "model_name": "ML Risk Model v2",
+    "trigger_reasons": [
+      "Unusual cash pattern",
+      "Multiple day deposits"
+    ],
+    "risk_score": 0.3,
+    "red_flags": [
+      "Structuring"
+    ]
+  },
+  "external_signals": {
+    "adverse_media": [
+      "News report: subject under investigation"
+    ],
+    "law_enforcement_contacted": {
+      "contacted": false,
+      "agency": null,
+      "contact_name": null,
+      "date": null
+    }
+  },
+  "data_quality": {
+    "missing_subject_tin": false,
+    "missing_counterparty": false,
+    "notes": "Subject declined to explain large cash deposits."
+  },
+  "SuspiciousActivityInformation": {
+    "26_AmountInvolved": {
+      "amount_usd": 45000.0,
+      "no_amount": false
+    },
+    "27_DateOrDateRange": {
+      "from": "01/15/2024",
+      "to": "03/01/2024"
+    },
+    "28_CumulativeAmount": null,
+    "29_Structuring": [
+      "Multiple transactions below CTR threshold"
+    ],
+    "30_TerroristFinancing": [],
+    "31_Fraud": [],
+    "32_Casinos": [],
+    "33_MoneyLaundering": [
+      "Suspicious rapid movement of funds",
+      "Transaction(s) out of pattern"
+    ],
+    "34_IdentificationDocumentation": [],
+    "35_OtherSuspiciousActivities": [
+      "No apparent business purpose"
+    ],
+    "36_Insurance": [],
+    "37_SecuritiesFuturesOptions": [],
+    "38_MortgageFraud": [],
+    "39_ProductTypesInvolved": [
+      "Cash deposits",
+      "Funds transfer",
+      "Cash withdrawals"
+    ],
+    "40_InstrumentTypesInvolved": [
+      "U.S. Currency",
+      "Funds transfer"
+    ]
+  },
+  "transactions": [
+    {
+      "tx_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      "timestamp": "01/18/2024 10:30:00",
+      "amount_usd": 9500.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX2222",
+      "location": "Miami, FL",
+      "product_type": "Cash deposits",
+      "instrument_type": "U.S. Currency",
+      "notes": "Multiple cash deposits made on the same day, just below the CTR threshold."
+    },
+    {
+      "tx_id": "b2c3d4e5-f678-9012-3456-7890abcdef12",
+      "timestamp": "01/22/2024 14:00:00",
+      "amount_usd": 30000.0,
+      "origin_account": "XXXXXX2222",
+      "destination_account": "XXXXXX3333",
+      "location": "Miami, FL",
+      "product_type": "Funds transfer",
+      "instrument_type": "Funds transfer",
+      "notes": "Large wire transfer to an offshore account shortly after the deposits."
+    },
+    {
+      "tx_id": "c3d4e5f6-7890-1234-5678-90abcdef1234",
+      "timestamp": "02/15/2024 09:15:00",
+      "amount_usd": 5500.0,
+      "origin_account": "XXXXXX1111",
+      "destination_account": "XXXXXX4444",
+      "location": "Miami, FL",
+      "product_type": "Cash withdrawals",
+      "instrument_type": "U.S. Currency",
+      "notes": "Another series of cash withdrawals just below the CTR threshold, inconsistent with account history."
+    }
+  ]
+}

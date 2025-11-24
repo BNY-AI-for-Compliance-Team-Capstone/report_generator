@@ -1,0 +1,146 @@
+{
+    "SuspiciousActivityInformation": {
+      "26_AmountInvolved": {
+        "amount_usd": "number_or_null",
+        "no_amount": "boolean"
+      },
+  
+      "27_DateOrDateRange": {
+        "from": "MM/DD/YYYY",
+        "to": "MM/DD/YYYY"
+      },
+  
+      "28_CumulativeAmount": "string_or_null",
+  
+      "29_Structuring": {
+        "29A": "Alters transaction to avoid recordkeeping requirement",
+        "29B": "Alters transaction to avoid CTR requirement",
+        "29C": "Cancels transaction to avoid BSA recordkeeping requirement",
+        "29D": "Multiple transactions below recordkeeping threshold",
+        "29E": "Multiple transactions below CTR threshold",
+        "29F": "Suspicious inquiry by customer regarding BSA reporting requirements",
+        "29Z": "Other - specify"
+      },
+  
+      "30_TerroristFinancing": {
+        "30A": "Known or suspected terrorist",
+        "30Z": "Other - specify"
+      },
+  
+      "31_Fraud": {
+        "31A": "ACH",
+        "31B": "Bribery or gratuity",
+        "31C": "Check",
+        "31D": "Corporate account takeover",
+        "31E": "Credit/Debit card",
+        "31F": "Healthcare",
+        "31G": "Identity theft",
+        "31H": "Mail",
+        "31I": "Mortgage",
+        "31J": "Wire",
+        "31Z": "Other - specify"
+      },
+  
+      "32_Casinos": {
+        "32A": "Alteration of gaming instruments",
+        "32B": "Minimal gaming",
+        "32C": "Suspicious chip redemption",
+        "32D": "Suspicious jackpot payout",
+        "32E": "Suspicious use of promotional credits",
+        "32Z": "Other - specify"
+      },
+  
+      "33_MoneyLaundering": {
+        "33A": "Suspicious activity using multiple locations",
+        "33B": "Suspicious EFT/wire transfers",
+        "33C": "Suspicious source of funds",
+        "33D": "Suspicious use of pass-through accounts",
+        "33E": "Suspicious currency exchanges",
+        "33F": "Suspicious use of monetary instruments",
+        "33G": "Suspicious funnel account activity",
+        "33H": "Suspicious use of multiple accounts",
+        "33I": "Suspicious structuring",
+        "33J": "Suspicious rapid movement of funds",
+        "33K": "Suspicious use of foreign accounts",
+        "33L": "Transaction(s) out of pattern",
+        "33Z": "Other - specify"
+      },
+  
+      "34_IdentificationDocumentation": {
+        "34A": "False identification",
+        "34B": "Multiple IDs",
+        "34C": "Suspicious document",
+        "34D": "Refusal to provide ID",
+        "34Z": "Other - specify"
+      },
+  
+      "35_OtherSuspiciousActivities": {
+        "35A": "Account takeover",
+        "35B": "Bank fraud",
+        "35C": "Consumer loan fraud",
+        "35D": "Credit card fraud",
+        "35E": "Debit card fraud",
+        "35F": "Employee loan fraud",
+        "35G": "False statement",
+        "35H": "Gaming fraud",
+        "35I": "Identity theft",
+        "35J": "Layering",
+        "35K": "Misuse of position or self-dealing",
+        "35L": "Mortgage loan fraud",
+        "35M": "No apparent business purpose",
+        "35N": "Multiple transaction locations",
+        "35O": "No apparent lawful purpose",
+        "35P": "Ponzi scheme",
+        "35Q": "Structuring (non-cash)",
+        "35R": "Unlicensed or unregistered MSB",
+        "35Z": "Other - specify"
+      },
+  
+      "36_Insurance": {
+        "36A": "Annuity fraud",
+        "36B": "Beneficiary or ownership changes",
+        "36C": "Excessive insurance",
+        "36D": "Unclear or no insurable interest",
+        "36Z": "Other - specify"
+      },
+  
+      "37_SecuritiesFuturesOptions": {
+        "37A": "Market manipulation",
+        "37B": "Insider trading",
+        "37C": "Wash trading",
+        "37D": "Matched orders",
+        "37Z": "Other - specify"
+      },
+  
+      "38_MortgageFraud": {
+        "38A": "Appraisal fraud",
+        "38B": "Income falsification",
+        "38C": "Occupancy misrepresentation",
+        "38D": "Property flipping",
+        "38E": "Straw borrower",
+        "38Z": "Other - specify"
+      },
+  
+      "39_ProductTypesInvolved": [
+        "Cash deposits",
+        "Cash withdrawals",
+        "Credit card",
+        "Debit card",
+        "Funds transfer",
+        "Money orders",
+        "Foreign currency",
+        "Certificate of deposit",
+        "Residential mortgage",
+        "Commercial mortgage"
+      ],
+  
+      "40_InstrumentTypesInvolved": [
+        "U.S. Currency",
+        "Funds transfer",
+        "Money orders",
+        "Foreign currency",
+        "Gaming instruments",
+        "Checks"
+      ]
+    }
+  }
