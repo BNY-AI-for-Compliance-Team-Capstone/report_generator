@@ -91,42 +91,13 @@ st.markdown(
 """,
     unsafe_allow_html=True,
 )
-
-
-def main():
-    """Main application function."""
+def render_sar_page():
+    """Render the original SAR narrative generator page (behavior unchanged)."""
     st.markdown(
         '<div class="main-header">SAR Report(Narrative) Generator</div>',
         unsafe_allow_html=True,
     )
     st.markdown("---")
-
-    # Sidebar for configuration
-    with st.sidebar:
-        st.header("⚙️ Configuration")
-        st.markdown("### API Setup")
-
-        # Check for Gemini API key
-        gemini_key = os.getenv("GEMINI_API_KEY")
-        if not gemini_key:
-            st.warning("⚠️ GEMINI_API_KEY not set in environment")
-            st.info("Set it using: `export GEMINI_API_KEY='your-key'`")
-            gemini_key_input = st.text_input("Or enter API key here:", type="password")
-            if gemini_key_input:
-                os.environ["GEMINI_API_KEY"] = gemini_key_input
-                gemini_key = gemini_key_input
-
-        st.markdown("---")
-        st.markdown("### About")
-        st.info(
-            """
-        This application generates SAR narratives using two approaches:
-        1. **Few-Shot ICL**: Uses in-context learning with examples
-        2. **Template-Based NLG**: Uses predefined templates
-        
-        Both narratives are evaluated and the best one is selected.
-        """
-        )
 
     # Main content area
     st.header("📤 Input SAR JSON Data")
@@ -542,6 +513,59 @@ def main():
                     "💡 Example JSON loaded below. You can edit it before using it."
                 )
                 # Note: The example will appear in the text_area above via session state
+
+
+def main():
+    """Main application function with simple navigation shell."""
+    # Sidebar for configuration and navigation
+    with st.sidebar:
+        st.header("⚙️ Configuration")
+        st.markdown("### API Setup")
+
+        # Check for Gemini API key
+        gemini_key = os.getenv("GEMINI_API_KEY")
+        if not gemini_key:
+            st.warning("⚠️ GEMINI_API_KEY not set in environment")
+            st.info("Set it using: `export GEMINI_API_KEY='your-key'`")
+            gemini_key_input = st.text_input("Or enter API key here:", type="password")
+            if gemini_key_input:
+                os.environ["GEMINI_API_KEY"] = gemini_key_input
+                gemini_key = gemini_key_input
+
+        st.markdown("---")
+        st.markdown("### Workspace")
+        page = st.radio(
+            "Select workspace",
+            (
+                "SAR Narrative Generator",
+                "CTR – New Filing",
+                "CTR – Filed Reports",
+            ),
+            key="nav_page",
+        )
+
+        st.markdown("---")
+        st.markdown("### About")
+        st.info(
+            """
+        This application generates SAR narratives using two approaches:
+        1. **Few-Shot ICL**: Uses in-context learning with examples
+        2. **Template-Based NLG**: Uses predefined templates
+        
+        Both narratives are evaluated and the best one is selected.
+        """
+        )
+
+    if page == "SAR Narrative Generator":
+        render_sar_page()
+    elif page == "CTR – New Filing":
+        from app.ctr.ctr_ui import render_ctr_new_filing_page
+
+        render_ctr_new_filing_page()
+    else:
+        from app.ctr.ctr_ui import render_ctr_filed_reports_page
+
+        render_ctr_filed_reports_page()
 
 
 if __name__ == "__main__":
